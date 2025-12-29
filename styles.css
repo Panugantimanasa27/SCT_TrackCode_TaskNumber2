@@ -1,0 +1,40 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f7f7f7;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.container {
+    text-align: center;
+    background: white;
+    padding: 20px 30px;
+    border-radius: 10px;
+    box-shadow: 0px 2px 10px rgba(0,0,0,0.1);
+}
+
+#display {
+    font-size: 2rem;
+    margin-bottom: 15px;
+}
+
+.controls button {
+    padding: 10px 15px;
+    margin: 5px;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+#laps {
+    margin-top: 15px;
+    list-style: none;
+    padding: 0;
+}
+
+#laps li {
+    border-top: 1px solid #ddd;
+    padding: 5px 0;
+}
